@@ -4674,3 +4674,193 @@ b097c97e,2026-11-27T15:56:40.259732,564762,Primera Division,Real Madrid CF,Depor
 182c2874,2026-11-27T15:56:40.259732,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,1X2 - Away,0.1547,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
 06e73548,2026-11-27T15:56:40.259732,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,Over 2.5 goals,0.6486,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
 72d9ad93,2026-11-27T15:56:40.259732,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,Under 2.5 goals,0.3514,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+c87a10ec,2026-11-28T14:52:17.591202,564760,Primera Division,Real Betis Balompié,Rayo Vallecano de Madrid,2026-11-28T13:00:00Z,1X2 - Home,0.4203,,,,1.75,1.59,11.17,4.2,poisson_baseline_v0
+c17c69d4,2026-11-28T14:52:17.591202,564760,Primera Division,Real Betis Balompié,Rayo Vallecano de Madrid,2026-11-28T13:00:00Z,1X2 - Draw,0.2279,,,,1.75,1.59,11.17,4.2,poisson_baseline_v0
+459f7d66,2026-11-28T14:52:17.591202,564760,Primera Division,Real Betis Balompié,Rayo Vallecano de Madrid,2026-11-28T13:00:00Z,1X2 - Away,0.3517,,,,1.75,1.59,11.17,4.2,poisson_baseline_v0
+bdaa4ed7,2026-11-28T14:52:17.591202,564760,Primera Division,Real Betis Balompié,Rayo Vallecano de Madrid,2026-11-28T13:00:00Z,Over 2.5 goals,0.6483,,,,1.75,1.59,11.17,4.2,poisson_baseline_v0
+f4571830,2026-11-28T14:52:17.591202,564760,Primera Division,Real Betis Balompié,Rayo Vallecano de Madrid,2026-11-28T13:00:00Z,Under 2.5 goals,0.3517,,,,1.75,1.59,11.17,4.2,poisson_baseline_v0
+8ce88688,2026-11-28T14:52:17.591202,558513,Serie A,Frosinone Calcio,Parma Calcio 1913,2026-11-28T14:00:00Z,1X2 - Home,0.5724,,,,2.04,1.18,11.17,3.0,poisson_baseline_v0
+7dbd3eef,2026-11-28T14:52:17.591202,558513,Serie A,Frosinone Calcio,Parma Calcio 1913,2026-11-28T14:00:00Z,1X2 - Draw,0.2118,,,,2.04,1.18,11.17,3.0,poisson_baseline_v0
+a1326588,2026-11-28T14:52:17.591202,558513,Serie A,Frosinone Calcio,Parma Calcio 1913,2026-11-28T14:00:00Z,1X2 - Away,0.2156,,,,2.04,1.18,11.17,3.0,poisson_baseline_v0
+3c39917b,2026-11-28T14:52:17.591202,558513,Serie A,Frosinone Calcio,Parma Calcio 1913,2026-11-28T14:00:00Z,Over 2.5 goals,0.6251,,,,2.04,1.18,11.17,3.0,poisson_baseline_v0
+5a6b1626,2026-11-28T14:52:17.591202,558513,Serie A,Frosinone Calcio,Parma Calcio 1913,2026-11-28T14:00:00Z,Under 2.5 goals,0.3749,,,,2.04,1.18,11.17,3.0,poisson_baseline_v0
+063efd90,2026-11-28T14:52:17.591202,565866,Bundesliga,1. FC Köln,SV 07 Elversberg,2026-11-28T14:30:00Z,1X2 - Home,0.1993,,,,1.23,2.24,10.9,3.73,poisson_baseline_v0
+220d7051,2026-11-28T14:52:17.591202,565866,Bundesliga,1. FC Köln,SV 07 Elversberg,2026-11-28T14:30:00Z,1X2 - Draw,0.1971,,,,1.23,2.24,10.9,3.73,poisson_baseline_v0
+2de7336d,2026-11-28T14:52:17.591202,565866,Bundesliga,1. FC Köln,SV 07 Elversberg,2026-11-28T14:30:00Z,1X2 - Away,0.6031,,,,1.23,2.24,10.9,3.73,poisson_baseline_v0
+86caea3e,2026-11-28T14:52:17.591202,565866,Bundesliga,1. FC Köln,SV 07 Elversberg,2026-11-28T14:30:00Z,Over 2.5 goals,0.673,,,,1.23,2.24,10.9,3.73,poisson_baseline_v0
+07fc977f,2026-11-28T14:52:17.591202,565866,Bundesliga,1. FC Köln,SV 07 Elversberg,2026-11-28T14:30:00Z,Under 2.5 goals,0.327,,,,1.23,2.24,10.9,3.73,poisson_baseline_v0
+f9220053,2026-11-28T14:52:17.591202,565868,Bundesliga,SC Paderborn 07,FC Schalke 04,2026-11-28T14:30:00Z,1X2 - Home,0.257,,,,0.86,1.23,10.1,3.73,poisson_baseline_v0
+38ceff85,2026-11-28T14:52:17.591202,565868,Bundesliga,SC Paderborn 07,FC Schalke 04,2026-11-28T14:30:00Z,1X2 - Draw,0.2934,,,,0.86,1.23,10.1,3.73,poisson_baseline_v0
+447f664e,2026-11-28T14:52:17.591202,565868,Bundesliga,SC Paderborn 07,FC Schalke 04,2026-11-28T14:30:00Z,1X2 - Away,0.4496,,,,0.86,1.23,10.1,3.73,poisson_baseline_v0
+5668903b,2026-11-28T14:52:17.591202,565868,Bundesliga,SC Paderborn 07,FC Schalke 04,2026-11-28T14:30:00Z,Over 2.5 goals,0.3469,,,,0.86,1.23,10.1,3.73,poisson_baseline_v0
+9cd25ceb,2026-11-28T14:52:17.591202,565868,Bundesliga,SC Paderborn 07,FC Schalke 04,2026-11-28T14:30:00Z,Under 2.5 goals,0.6531,,,,0.86,1.23,10.1,3.73,poisson_baseline_v0
+62ced2cf,2026-11-28T14:52:17.591202,565874,Bundesliga,Hamburger SV,FC Bayern München,2026-11-28T14:30:00Z,1X2 - Home,0.0198,,,,0.87,4.87,10.7,3.07,poisson_baseline_v0
+2bfaad25,2026-11-28T14:52:17.591202,565874,Bundesliga,Hamburger SV,FC Bayern München,2026-11-28T14:30:00Z,1X2 - Draw,0.0399,,,,0.87,4.87,10.7,3.07,poisson_baseline_v0
+69bf4cac,2026-11-28T14:52:17.591202,565874,Bundesliga,Hamburger SV,FC Bayern München,2026-11-28T14:30:00Z,1X2 - Away,0.8801,,,,0.87,4.87,10.7,3.07,poisson_baseline_v0
+3c4a0985,2026-11-28T14:52:17.591202,565874,Bundesliga,Hamburger SV,FC Bayern München,2026-11-28T14:30:00Z,Over 2.5 goals,0.8652,,,,0.87,4.87,10.7,3.07,poisson_baseline_v0
+7e2a8a9d,2026-11-28T14:52:17.591202,565874,Bundesliga,Hamburger SV,FC Bayern München,2026-11-28T14:30:00Z,Under 2.5 goals,0.1348,,,,0.87,4.87,10.7,3.07,poisson_baseline_v0
+f146ab5c,2026-11-28T14:52:17.591202,565867,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28T14:30:00Z,1X2 - Home,0.5057,,,,2.41,1.85,10.3,4.8,poisson_baseline_v0
+f9bfb677,2026-11-28T14:52:17.591202,565867,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28T14:30:00Z,1X2 - Draw,0.1937,,,,2.41,1.85,10.3,4.8,poisson_baseline_v0
+b0e8fac3,2026-11-28T14:52:17.591202,565867,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28T14:30:00Z,1X2 - Away,0.2995,,,,2.41,1.85,10.3,4.8,poisson_baseline_v0
+cb9eaeeb,2026-11-28T14:52:17.591202,565867,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28T14:30:00Z,Over 2.5 goals,0.7966,,,,2.41,1.85,10.3,4.8,poisson_baseline_v0
+2923b4c4,2026-11-28T14:52:17.591202,565867,Bundesliga,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28T14:30:00Z,Under 2.5 goals,0.2034,,,,2.41,1.85,10.3,4.8,poisson_baseline_v0
+783f1cc2,2026-11-28T14:52:17.591202,560652,Premier League,Leeds United FC,Coventry City FC,2026-11-28T15:00:00Z,1X2 - Home,0.5403,,,,1.56,0.85,8.64,3.27,poisson_baseline_v0
+e22dd8e0,2026-11-28T14:52:17.591202,560652,Premier League,Leeds United FC,Coventry City FC,2026-11-28T15:00:00Z,1X2 - Draw,0.2552,,,,1.56,0.85,8.64,3.27,poisson_baseline_v0
+59a10665,2026-11-28T14:52:17.591202,560652,Premier League,Leeds United FC,Coventry City FC,2026-11-28T15:00:00Z,1X2 - Away,0.2045,,,,1.56,0.85,8.64,3.27,poisson_baseline_v0
+ca5f1da5,2026-11-28T14:52:17.591202,560652,Premier League,Leeds United FC,Coventry City FC,2026-11-28T15:00:00Z,Over 2.5 goals,0.4312,,,,1.56,0.85,8.64,3.27,poisson_baseline_v0
+56bc7cbf,2026-11-28T14:52:17.591202,560652,Premier League,Leeds United FC,Coventry City FC,2026-11-28T15:00:00Z,Under 2.5 goals,0.5688,,,,1.56,0.85,8.64,3.27,poisson_baseline_v0
+3d2b1b27,2026-11-28T14:52:17.591202,560655,Premier League,Manchester United FC,Brentford FC,2026-11-28T15:00:00Z,1X2 - Home,0.1617,,,,1.12,2.4,10.2,4.8,poisson_baseline_v0
+abfd5b63,2026-11-28T14:52:17.591202,560655,Premier League,Manchester United FC,Brentford FC,2026-11-28T15:00:00Z,1X2 - Draw,0.1817,,,,1.12,2.4,10.2,4.8,poisson_baseline_v0
+0b4c50ea,2026-11-28T14:52:17.591202,560655,Premier League,Manchester United FC,Brentford FC,2026-11-28T15:00:00Z,1X2 - Away,0.6557,,,,1.12,2.4,10.2,4.8,poisson_baseline_v0
+ea44387e,2026-11-28T14:52:17.591202,560655,Premier League,Manchester United FC,Brentford FC,2026-11-28T15:00:00Z,Over 2.5 goals,0.6812,,,,1.12,2.4,10.2,4.8,poisson_baseline_v0
+230ed2b6,2026-11-28T14:52:17.591202,560655,Premier League,Manchester United FC,Brentford FC,2026-11-28T15:00:00Z,Under 2.5 goals,0.3188,,,,1.12,2.4,10.2,4.8,poisson_baseline_v0
+477b6c1c,2026-11-28T14:52:17.591202,564767,Primera Division,Málaga CF,Athletic Club,2026-11-28T15:15:00Z,1X2 - Home,0.1026,,,,0.6,1.98,10.03,4.16,poisson_baseline_v0
+c3c70434,2026-11-28T14:52:17.591202,564767,Primera Division,Málaga CF,Athletic Club,2026-11-28T15:15:00Z,1X2 - Draw,0.1965,,,,0.6,1.98,10.03,4.16,poisson_baseline_v0
+98e8423f,2026-11-28T14:52:17.591202,564767,Primera Division,Málaga CF,Athletic Club,2026-11-28T15:15:00Z,1X2 - Away,0.7007,,,,0.6,1.98,10.03,4.16,poisson_baseline_v0
+28c571dd,2026-11-28T14:52:17.591202,564767,Primera Division,Málaga CF,Athletic Club,2026-11-28T15:15:00Z,Over 2.5 goals,0.476,,,,0.6,1.98,10.03,4.16,poisson_baseline_v0
+74cfa382,2026-11-28T14:52:17.591202,564767,Primera Division,Málaga CF,Athletic Club,2026-11-28T15:15:00Z,Under 2.5 goals,0.524,,,,0.6,1.98,10.03,4.16,poisson_baseline_v0
+816f3df7,2026-11-28T14:52:17.591202,559612,Ligue 1,Angers SCO,Racing Club de Lens,2026-11-28T16:15:00Z,1X2 - Home,0.0699,,,,0.67,2.66,11.13,4.27,poisson_baseline_v0
+78d9fca3,2026-11-28T14:52:17.591202,559612,Ligue 1,Angers SCO,Racing Club de Lens,2026-11-28T16:15:00Z,1X2 - Draw,0.1341,,,,0.67,2.66,11.13,4.27,poisson_baseline_v0
+1079d630,2026-11-28T14:52:17.591202,559612,Ligue 1,Angers SCO,Racing Club de Lens,2026-11-28T16:15:00Z,1X2 - Away,0.7942,,,,0.67,2.66,11.13,4.27,poisson_baseline_v0
+9f36decd,2026-11-28T14:52:17.591202,559612,Ligue 1,Angers SCO,Racing Club de Lens,2026-11-28T16:15:00Z,Over 2.5 goals,0.6455,,,,0.67,2.66,11.13,4.27,poisson_baseline_v0
+332eead1,2026-11-28T14:52:17.591202,559612,Ligue 1,Angers SCO,Racing Club de Lens,2026-11-28T16:15:00Z,Under 2.5 goals,0.3545,,,,0.67,2.66,11.13,4.27,poisson_baseline_v0
+2ba9eb59,2026-11-28T14:52:17.591202,558514,Serie A,Torino FC,SS Lazio,2026-11-28T17:00:00Z,1X2 - Home,0.1231,,,,0.91,2.41,9.07,3.33,poisson_baseline_v0
+576a7a7f,2026-11-28T14:52:17.591202,558514,Serie A,Torino FC,SS Lazio,2026-11-28T17:00:00Z,1X2 - Draw,0.1707,,,,0.91,2.41,9.07,3.33,poisson_baseline_v0
+578b793c,2026-11-28T14:52:17.591202,558514,Serie A,Torino FC,SS Lazio,2026-11-28T17:00:00Z,1X2 - Away,0.7053,,,,0.91,2.41,9.07,3.33,poisson_baseline_v0
+810a89d3,2026-11-28T14:52:17.591202,558514,Serie A,Torino FC,SS Lazio,2026-11-28T17:00:00Z,Over 2.5 goals,0.6436,,,,0.91,2.41,9.07,3.33,poisson_baseline_v0
+3a2b2528,2026-11-28T14:52:17.591202,558514,Serie A,Torino FC,SS Lazio,2026-11-28T17:00:00Z,Under 2.5 goals,0.3564,,,,0.91,2.41,9.07,3.33,poisson_baseline_v0
+1842268a,2026-11-28T14:52:17.591202,564759,Primera Division,Elche CF,Club Atlético de Madrid,2026-11-28T17:30:00Z,1X2 - Home,0.0988,,,,0.78,2.45,9.0,5.13,poisson_baseline_v0
+b866b22c,2026-11-28T14:52:17.591202,564759,Primera Division,Elche CF,Club Atlético de Madrid,2026-11-28T17:30:00Z,1X2 - Draw,0.1601,,,,0.78,2.45,9.0,5.13,poisson_baseline_v0
+0b6da3c8,2026-11-28T14:52:17.591202,564759,Primera Division,Elche CF,Club Atlético de Madrid,2026-11-28T17:30:00Z,1X2 - Away,0.7402,,,,0.78,2.45,9.0,5.13,poisson_baseline_v0
+36ecca63,2026-11-28T14:52:17.591202,564759,Primera Division,Elche CF,Club Atlético de Madrid,2026-11-28T17:30:00Z,Over 2.5 goals,0.6235,,,,0.78,2.45,9.0,5.13,poisson_baseline_v0
+45235b5c,2026-11-28T14:52:17.591202,564759,Primera Division,Elche CF,Club Atlético de Madrid,2026-11-28T17:30:00Z,Under 2.5 goals,0.3765,,,,0.78,2.45,9.0,5.13,poisson_baseline_v0
+1ac4ffac,2026-11-28T14:52:17.591202,560653,Premier League,Ipswich Town FC,Aston Villa FC,2026-11-28T17:30:00Z,1X2 - Home,0.1879,,,,1.24,2.36,8.63,3.87,poisson_baseline_v0
+bbc37d1a,2026-11-28T14:52:17.591202,560653,Premier League,Ipswich Town FC,Aston Villa FC,2026-11-28T17:30:00Z,1X2 - Draw,0.1888,,,,1.24,2.36,8.63,3.87,poisson_baseline_v0
+41ec7247,2026-11-28T14:52:17.591202,560653,Premier League,Ipswich Town FC,Aston Villa FC,2026-11-28T17:30:00Z,1X2 - Away,0.6225,,,,1.24,2.36,8.63,3.87,poisson_baseline_v0
+1f5a411b,2026-11-28T14:52:17.591202,560653,Premier League,Ipswich Town FC,Aston Villa FC,2026-11-28T17:30:00Z,Over 2.5 goals,0.6951,,,,1.24,2.36,8.63,3.87,poisson_baseline_v0
+ccfd17f1,2026-11-28T14:52:17.591202,560653,Premier League,Ipswich Town FC,Aston Villa FC,2026-11-28T17:30:00Z,Under 2.5 goals,0.3049,,,,1.24,2.36,8.63,3.87,poisson_baseline_v0
+e35a28d3,2026-11-28T14:52:17.591202,565870,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2026-11-28T17:30:00Z,1X2 - Home,0.4265,,,,2.04,1.88,11.53,3.67,poisson_baseline_v0
+6b8776da,2026-11-28T14:52:17.591202,565870,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2026-11-28T17:30:00Z,1X2 - Draw,0.2087,,,,2.04,1.88,11.53,3.67,poisson_baseline_v0
+997d0b3f,2026-11-28T14:52:17.591202,565870,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2026-11-28T17:30:00Z,1X2 - Away,0.3644,,,,2.04,1.88,11.53,3.67,poisson_baseline_v0
+aee5b50c,2026-11-28T14:52:17.591202,565870,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2026-11-28T17:30:00Z,Over 2.5 goals,0.7493,,,,2.04,1.88,11.53,3.67,poisson_baseline_v0
+12e70dc9,2026-11-28T14:52:17.591202,565870,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,2026-11-28T17:30:00Z,Under 2.5 goals,0.2507,,,,2.04,1.88,11.53,3.67,poisson_baseline_v0
+aae5233c,2026-11-28T14:52:17.591202,559613,Ligue 1,Le Havre AC,RC Strasbourg Alsace,2026-11-28T19:45:00Z,1X2 - Home,0.1741,,,,1.55,3.0,8.4,4.13,poisson_baseline_v0
+68e44908,2026-11-28T14:52:17.591202,559613,Ligue 1,Le Havre AC,RC Strasbourg Alsace,2026-11-28T19:45:00Z,1X2 - Draw,0.157,,,,1.55,3.0,8.4,4.13,poisson_baseline_v0
+0bd83eb0,2026-11-28T14:52:17.591202,559613,Ligue 1,Le Havre AC,RC Strasbourg Alsace,2026-11-28T19:45:00Z,1X2 - Away,0.665,,,,1.55,3.0,8.4,4.13,poisson_baseline_v0
+48004207,2026-11-28T14:52:17.591202,559613,Ligue 1,Le Havre AC,RC Strasbourg Alsace,2026-11-28T19:45:00Z,Over 2.5 goals,0.8277,,,,1.55,3.0,8.4,4.13,poisson_baseline_v0
+bdcd436e,2026-11-28T14:52:17.591202,559613,Ligue 1,Le Havre AC,RC Strasbourg Alsace,2026-11-28T19:45:00Z,Under 2.5 goals,0.1723,,,,1.55,3.0,8.4,4.13,poisson_baseline_v0
+bcb66a03,2026-11-28T14:52:17.591202,558518,Serie A,FC Internazionale Milano,Genoa CFC,2026-11-28T19:45:00Z,1X2 - Home,0.647,,,,2.24,1.03,8.9,3.13,poisson_baseline_v0
+994db86d,2026-11-28T14:52:17.591202,558518,Serie A,FC Internazionale Milano,Genoa CFC,2026-11-28T19:45:00Z,1X2 - Draw,0.1912,,,,2.24,1.03,8.9,3.13,poisson_baseline_v0
+b5e54386,2026-11-28T14:52:17.591202,558518,Serie A,FC Internazionale Milano,Genoa CFC,2026-11-28T19:45:00Z,1X2 - Away,0.1613,,,,2.24,1.03,8.9,3.13,poisson_baseline_v0
+b5ac63c6,2026-11-28T14:52:17.591202,558518,Serie A,FC Internazionale Milano,Genoa CFC,2026-11-28T19:45:00Z,Over 2.5 goals,0.6336,,,,2.24,1.03,8.9,3.13,poisson_baseline_v0
+0b11c2ff,2026-11-28T14:52:17.591202,558518,Serie A,FC Internazionale Milano,Genoa CFC,2026-11-28T19:45:00Z,Under 2.5 goals,0.3664,,,,2.24,1.03,8.9,3.13,poisson_baseline_v0
+a5bafcf1,2026-11-28T14:52:17.591202,559620,Ligue 1,OGC Nice,ES Troyes AC,2026-11-28T19:45:00Z,1X2 - Home,0.5243,,,,1.53,0.88,9.43,3.6,poisson_baseline_v0
+60efd90f,2026-11-28T14:52:17.591202,559620,Ligue 1,OGC Nice,ES Troyes AC,2026-11-28T19:45:00Z,1X2 - Draw,0.2581,,,,1.53,0.88,9.43,3.6,poisson_baseline_v0
+54be992d,2026-11-28T14:52:17.591202,559620,Ligue 1,OGC Nice,ES Troyes AC,2026-11-28T19:45:00Z,1X2 - Away,0.2176,,,,1.53,0.88,9.43,3.6,poisson_baseline_v0
+967e6170,2026-11-28T14:52:17.591202,559620,Ligue 1,OGC Nice,ES Troyes AC,2026-11-28T19:45:00Z,Over 2.5 goals,0.4339,,,,1.53,0.88,9.43,3.6,poisson_baseline_v0
+682618d3,2026-11-28T14:52:17.591202,559620,Ligue 1,OGC Nice,ES Troyes AC,2026-11-28T19:45:00Z,Under 2.5 goals,0.5661,,,,1.53,0.88,9.43,3.6,poisson_baseline_v0
+71b97096,2026-11-28T14:52:17.591202,559614,Ligue 1,Paris Saint-Germain FC,FC Lorient,2026-11-28T19:45:00Z,1X2 - Home,0.4699,,,,1.46,1.03,9.07,2.4,poisson_baseline_v0
+0ea62760,2026-11-28T14:52:17.591202,559614,Ligue 1,Paris Saint-Germain FC,FC Lorient,2026-11-28T19:45:00Z,1X2 - Draw,0.2631,,,,1.46,1.03,9.07,2.4,poisson_baseline_v0
+c706e9ca,2026-11-28T14:52:17.591202,559614,Ligue 1,Paris Saint-Germain FC,FC Lorient,2026-11-28T19:45:00Z,1X2 - Away,0.2669,,,,1.46,1.03,9.07,2.4,poisson_baseline_v0
+7c4d4dd2,2026-11-28T14:52:17.591202,559614,Ligue 1,Paris Saint-Germain FC,FC Lorient,2026-11-28T19:45:00Z,Over 2.5 goals,0.4536,,,,1.46,1.03,9.07,2.4,poisson_baseline_v0
+3b8fcd51,2026-11-28T14:52:17.591202,559614,Ligue 1,Paris Saint-Germain FC,FC Lorient,2026-11-28T19:45:00Z,Under 2.5 goals,0.5464,,,,1.46,1.03,9.07,2.4,poisson_baseline_v0
+e1474417,2026-11-28T14:52:17.591202,559617,Ligue 1,Le Mans FC,Lille OSC,2026-11-28T19:45:00Z,1X2 - Home,0.137,,,,0.66,1.74,9.06,4.57,poisson_baseline_v0
+83fe48ba,2026-11-28T14:52:17.591202,559617,Ligue 1,Le Mans FC,Lille OSC,2026-11-28T19:45:00Z,1X2 - Draw,0.2287,,,,0.66,1.74,9.06,4.57,poisson_baseline_v0
+4ac869e8,2026-11-28T14:52:17.591202,559617,Ligue 1,Le Mans FC,Lille OSC,2026-11-28T19:45:00Z,1X2 - Away,0.6342,,,,0.66,1.74,9.06,4.57,poisson_baseline_v0
+9c9b2574,2026-11-28T14:52:17.591202,559617,Ligue 1,Le Mans FC,Lille OSC,2026-11-28T19:45:00Z,Over 2.5 goals,0.4313,,,,0.66,1.74,9.06,4.57,poisson_baseline_v0
+7a2d0c2e,2026-11-28T14:52:17.591202,559617,Ligue 1,Le Mans FC,Lille OSC,2026-11-28T19:45:00Z,Under 2.5 goals,0.5687,,,,0.66,1.74,9.06,4.57,poisson_baseline_v0
+428babbc,2026-11-28T14:52:17.591202,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,1X2 - Home,0.6593,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+3b45116b,2026-11-28T14:52:17.591202,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,1X2 - Draw,0.1853,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+394eb71d,2026-11-28T14:52:17.591202,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,1X2 - Away,0.1547,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+dcfd8dc1,2026-11-28T14:52:17.591202,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,Over 2.5 goals,0.6486,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+09b26938,2026-11-28T14:52:17.591202,564762,Primera Division,Real Madrid CF,Deportivo Alavés,2026-11-28T20:00:00Z,Under 2.5 goals,0.3514,,,,2.31,1.03,9.3,4.4,poisson_baseline_v0
+5dc367cc,2026-11-28T14:52:17.591202,558517,Serie A,Udinese Calcio,ACF Fiorentina,2026-11-29T11:30:00Z,1X2 - Home,0.2564,,,,1.32,1.96,9.43,3.8,poisson_baseline_v0
+9f043742,2026-11-28T14:52:17.591202,558517,Serie A,Udinese Calcio,ACF Fiorentina,2026-11-29T11:30:00Z,1X2 - Draw,0.2194,,,,1.32,1.96,9.43,3.8,poisson_baseline_v0
+25635e05,2026-11-28T14:52:17.591202,558517,Serie A,Udinese Calcio,ACF Fiorentina,2026-11-29T11:30:00Z,1X2 - Away,0.5239,,,,1.32,1.96,9.43,3.8,poisson_baseline_v0
+2e4706e2,2026-11-28T14:52:17.591202,558517,Serie A,Udinese Calcio,ACF Fiorentina,2026-11-29T11:30:00Z,Over 2.5 goals,0.6349,,,,1.32,1.96,9.43,3.8,poisson_baseline_v0
+cc26c651,2026-11-28T14:52:17.591202,558517,Serie A,Udinese Calcio,ACF Fiorentina,2026-11-29T11:30:00Z,Under 2.5 goals,0.3651,,,,1.32,1.96,9.43,3.8,poisson_baseline_v0
+c964a630,2026-11-28T14:52:17.591202,560656,Premier League,Everton FC,Liverpool FC,2026-11-29T12:00:00Z,1X2 - Home,0.1919,,,,0.98,1.89,10.17,4.8,poisson_baseline_v0
+8a647a8b,2026-11-28T14:52:17.591202,560656,Premier League,Everton FC,Liverpool FC,2026-11-29T12:00:00Z,1X2 - Draw,0.222,,,,0.98,1.89,10.17,4.8,poisson_baseline_v0
+1ad324f3,2026-11-28T14:52:17.591202,560656,Premier League,Everton FC,Liverpool FC,2026-11-29T12:00:00Z,1X2 - Away,0.5859,,,,0.98,1.89,10.17,4.8,poisson_baseline_v0
+227f3208,2026-11-28T14:52:17.591202,560656,Premier League,Everton FC,Liverpool FC,2026-11-29T12:00:00Z,Over 2.5 goals,0.5454,,,,0.98,1.89,10.17,4.8,poisson_baseline_v0
+aa457bbd,2026-11-28T14:52:17.591202,560656,Premier League,Everton FC,Liverpool FC,2026-11-29T12:00:00Z,Under 2.5 goals,0.4546,,,,0.98,1.89,10.17,4.8,poisson_baseline_v0
+3c08e374,2026-11-28T14:52:17.591202,564761,Primera Division,Valencia CF,CA Osasuna,2026-11-29T13:00:00Z,1X2 - Home,0.352,,,,1.27,1.33,8.93,5.47,poisson_baseline_v0
+8c6dfe53,2026-11-28T14:52:17.591202,564761,Primera Division,Valencia CF,CA Osasuna,2026-11-29T13:00:00Z,1X2 - Draw,0.2638,,,,1.27,1.33,8.93,5.47,poisson_baseline_v0
+caf1454b,2026-11-28T14:52:17.591202,564761,Primera Division,Valencia CF,CA Osasuna,2026-11-29T13:00:00Z,1X2 - Away,0.3842,,,,1.27,1.33,8.93,5.47,poisson_baseline_v0
+4ef4f3fe,2026-11-28T14:52:17.591202,564761,Primera Division,Valencia CF,CA Osasuna,2026-11-29T13:00:00Z,Over 2.5 goals,0.4813,,,,1.27,1.33,8.93,5.47,poisson_baseline_v0
+790b8a5e,2026-11-28T14:52:17.591202,564761,Primera Division,Valencia CF,CA Osasuna,2026-11-29T13:00:00Z,Under 2.5 goals,0.5187,,,,1.27,1.33,8.93,5.47,poisson_baseline_v0
+e6be358b,2026-11-28T14:52:17.591202,558509,Serie A,US Sassuolo Calcio,SSC Napoli,2026-11-29T14:00:00Z,1X2 - Home,0.0774,,,,0.98,3.23,9.83,2.93,poisson_baseline_v0
+534c4d6e,2026-11-28T14:52:17.591202,558509,Serie A,US Sassuolo Calcio,SSC Napoli,2026-11-29T14:00:00Z,1X2 - Draw,0.1146,,,,0.98,3.23,9.83,2.93,poisson_baseline_v0
+70058f85,2026-11-28T14:52:17.591202,558509,Serie A,US Sassuolo Calcio,SSC Napoli,2026-11-29T14:00:00Z,1X2 - Away,0.8019,,,,0.98,3.23,9.83,2.93,poisson_baseline_v0
+84e8e1f2,2026-11-28T14:52:17.591202,558509,Serie A,US Sassuolo Calcio,SSC Napoli,2026-11-29T14:00:00Z,Over 2.5 goals,0.7851,,,,0.98,3.23,9.83,2.93,poisson_baseline_v0
+202324ef,2026-11-28T14:52:17.591202,558509,Serie A,US Sassuolo Calcio,SSC Napoli,2026-11-29T14:00:00Z,Under 2.5 goals,0.2149,,,,0.98,3.23,9.83,2.93,poisson_baseline_v0
+971ee059,2026-11-28T14:52:17.591202,559619,Ligue 1,AJ Auxerre,Olympique de Marseille,2026-11-29T14:00:00Z,1X2 - Home,0.1536,,,,1.49,3.11,9.47,4.07,poisson_baseline_v0
+90ea1b54,2026-11-28T14:52:17.591202,559619,Ligue 1,AJ Auxerre,Olympique de Marseille,2026-11-29T14:00:00Z,1X2 - Draw,0.1479,,,,1.49,3.11,9.47,4.07,poisson_baseline_v0
+ea253e60,2026-11-28T14:52:17.591202,559619,Ligue 1,AJ Auxerre,Olympique de Marseille,2026-11-29T14:00:00Z,1X2 - Away,0.6937,,,,1.49,3.11,9.47,4.07,poisson_baseline_v0
+634fbe45,2026-11-28T14:52:17.591202,559619,Ligue 1,AJ Auxerre,Olympique de Marseille,2026-11-29T14:00:00Z,Over 2.5 goals,0.8328,,,,1.49,3.11,9.47,4.07,poisson_baseline_v0
+f5e0bba4,2026-11-28T14:52:17.591202,559619,Ligue 1,AJ Auxerre,Olympique de Marseille,2026-11-29T14:00:00Z,Under 2.5 goals,0.1672,,,,1.49,3.11,9.47,4.07,poisson_baseline_v0
+06e4d263,2026-11-28T14:52:17.591202,560659,Premier League,Brighton & Hove Albion FC,Newcastle United FC,2026-11-29T14:05:00Z,1X2 - Home,0.5526,,,,1.97,1.2,9.57,5.2,poisson_baseline_v0
+f4e24863,2026-11-28T14:52:17.591202,560659,Premier League,Brighton & Hove Albion FC,Newcastle United FC,2026-11-29T14:05:00Z,1X2 - Draw,0.2177,,,,1.97,1.2,9.57,5.2,poisson_baseline_v0
+b53e470a,2026-11-28T14:52:17.591202,560659,Premier League,Brighton & Hove Albion FC,Newcastle United FC,2026-11-29T14:05:00Z,1X2 - Away,0.2295,,,,1.97,1.2,9.57,5.2,poisson_baseline_v0
+537c170e,2026-11-28T14:52:17.591202,560659,Premier League,Brighton & Hove Albion FC,Newcastle United FC,2026-11-29T14:05:00Z,Over 2.5 goals,0.6148,,,,1.97,1.2,9.57,5.2,poisson_baseline_v0
+5279662f,2026-11-28T14:52:17.591202,560659,Premier League,Brighton & Hove Albion FC,Newcastle United FC,2026-11-29T14:05:00Z,Under 2.5 goals,0.3852,,,,1.97,1.2,9.57,5.2,poisson_baseline_v0
+e0a1482a,2026-11-28T14:52:17.591202,560661,Premier League,Crystal Palace FC,Hull City AFC,2026-11-29T14:05:00Z,1X2 - Home,0.111,,,,0.73,2.18,10.37,4.37,poisson_baseline_v0
+be248d4e,2026-11-28T14:52:17.591202,560661,Premier League,Crystal Palace FC,Hull City AFC,2026-11-29T14:05:00Z,1X2 - Draw,0.1824,,,,0.73,2.18,10.37,4.37,poisson_baseline_v0
+ca30c227,2026-11-28T14:52:17.591202,560661,Premier League,Crystal Palace FC,Hull City AFC,2026-11-29T14:05:00Z,1X2 - Away,0.7061,,,,0.73,2.18,10.37,4.37,poisson_baseline_v0
+96450b6c,2026-11-28T14:52:17.591202,560661,Premier League,Crystal Palace FC,Hull City AFC,2026-11-29T14:05:00Z,Over 2.5 goals,0.5557,,,,0.73,2.18,10.37,4.37,poisson_baseline_v0
+bee4a132,2026-11-28T14:52:17.591202,560661,Premier League,Crystal Palace FC,Hull City AFC,2026-11-29T14:05:00Z,Under 2.5 goals,0.4443,,,,0.73,2.18,10.37,4.37,poisson_baseline_v0
+014649e2,2026-11-28T14:52:17.591202,560660,Premier League,Sunderland AFC,Tottenham Hotspur FC,2026-11-29T14:05:00Z,1X2 - Home,0.1909,,,,0.6,1.16,10.1,5.07,poisson_baseline_v0
+b3a68c0f,2026-11-28T14:52:17.591202,560660,Premier League,Sunderland AFC,Tottenham Hotspur FC,2026-11-29T14:05:00Z,1X2 - Draw,0.3141,,,,0.6,1.16,10.1,5.07,poisson_baseline_v0
+6d4ea2b8,2026-11-28T14:52:17.591202,560660,Premier League,Sunderland AFC,Tottenham Hotspur FC,2026-11-29T14:05:00Z,1X2 - Away,0.495,,,,0.6,1.16,10.1,5.07,poisson_baseline_v0
+dbcf91a9,2026-11-28T14:52:17.591202,560660,Premier League,Sunderland AFC,Tottenham Hotspur FC,2026-11-29T14:05:00Z,Over 2.5 goals,0.2592,,,,0.6,1.16,10.1,5.07,poisson_baseline_v0
+f1f576d1,2026-11-28T14:52:17.591202,560660,Premier League,Sunderland AFC,Tottenham Hotspur FC,2026-11-29T14:05:00Z,Under 2.5 goals,0.7408,,,,0.6,1.16,10.1,5.07,poisson_baseline_v0
+f6864b4c,2026-11-28T14:52:17.591202,560657,Premier League,Fulham FC,AFC Bournemouth,2026-11-29T14:05:00Z,1X2 - Home,0.1612,,,,0.64,1.48,9.9,4.67,poisson_baseline_v0
+d7031ae6,2026-11-28T14:52:17.591202,560657,Premier League,Fulham FC,AFC Bournemouth,2026-11-29T14:05:00Z,1X2 - Draw,0.2643,,,,0.64,1.48,9.9,4.67,poisson_baseline_v0
+7aa295c4,2026-11-28T14:52:17.591202,560657,Premier League,Fulham FC,AFC Bournemouth,2026-11-29T14:05:00Z,1X2 - Away,0.5744,,,,0.64,1.48,9.9,4.67,poisson_baseline_v0
+912a2072,2026-11-28T14:52:17.591202,560657,Premier League,Fulham FC,AFC Bournemouth,2026-11-29T14:05:00Z,Over 2.5 goals,0.3547,,,,0.64,1.48,9.9,4.67,poisson_baseline_v0
+d929cf9f,2026-11-28T14:52:17.591202,560657,Premier League,Fulham FC,AFC Bournemouth,2026-11-29T14:05:00Z,Under 2.5 goals,0.6453,,,,0.64,1.48,9.9,4.67,poisson_baseline_v0
+90026fb5,2026-11-28T14:52:17.591202,565873,Bundesliga,SC Freiburg,RB Leipzig,2026-11-29T14:30:00Z,1X2 - Home,0.2754,,,,1.9,2.64,8.87,2.93,poisson_baseline_v0
+b86a5bff,2026-11-28T14:52:17.591202,565873,Bundesliga,SC Freiburg,RB Leipzig,2026-11-29T14:30:00Z,1X2 - Draw,0.1832,,,,1.9,2.64,8.87,2.93,poisson_baseline_v0
+4eea5d56,2026-11-28T14:52:17.591202,565873,Bundesliga,SC Freiburg,RB Leipzig,2026-11-29T14:30:00Z,1X2 - Away,0.5396,,,,1.9,2.64,8.87,2.93,poisson_baseline_v0
+ad5b8665,2026-11-28T14:52:17.591202,565873,Bundesliga,SC Freiburg,RB Leipzig,2026-11-29T14:30:00Z,Over 2.5 goals,0.8288,,,,1.9,2.64,8.87,2.93,poisson_baseline_v0
+6e2fe30c,2026-11-28T14:52:17.591202,565873,Bundesliga,SC Freiburg,RB Leipzig,2026-11-29T14:30:00Z,Under 2.5 goals,0.1712,,,,1.9,2.64,8.87,2.93,poisson_baseline_v0
+70e805e8,2026-11-28T14:52:17.591202,564766,Primera Division,RC Deportivo La Coruña,FC Barcelona,2026-11-29T15:15:00Z,1X2 - Home,0.0432,,,,1.07,4.28,10.17,4.21,poisson_baseline_v0
+4745da38,2026-11-28T14:52:17.591202,564766,Primera Division,RC Deportivo La Coruña,FC Barcelona,2026-11-29T15:15:00Z,1X2 - Draw,0.0682,,,,1.07,4.28,10.17,4.21,poisson_baseline_v0
+b2b3d96c,2026-11-28T14:52:17.591202,564766,Primera Division,RC Deportivo La Coruña,FC Barcelona,2026-11-29T15:15:00Z,1X2 - Away,0.8576,,,,1.07,4.28,10.17,4.21,poisson_baseline_v0
+5161604d,2026-11-28T14:52:17.591202,564766,Primera Division,RC Deportivo La Coruña,FC Barcelona,2026-11-29T15:15:00Z,Over 2.5 goals,0.8708,,,,1.07,4.28,10.17,4.21,poisson_baseline_v0
+4b9da5dd,2026-11-28T14:52:17.591202,564766,Primera Division,RC Deportivo La Coruña,FC Barcelona,2026-11-29T15:15:00Z,Under 2.5 goals,0.1292,,,,1.07,4.28,10.17,4.21,poisson_baseline_v0
+5faa878e,2026-11-28T14:52:17.591202,560654,Premier League,Arsenal FC,Manchester City FC,2026-11-29T16:30:00Z,1X2 - Home,0.439,,,,1.17,0.82,9.93,3.33,poisson_baseline_v0
+2d82048b,2026-11-28T14:52:17.591202,560654,Premier League,Arsenal FC,Manchester City FC,2026-11-29T16:30:00Z,1X2 - Draw,0.3033,,,,1.17,0.82,9.93,3.33,poisson_baseline_v0
+758d78d8,2026-11-28T14:52:17.591202,560654,Premier League,Arsenal FC,Manchester City FC,2026-11-29T16:30:00Z,1X2 - Away,0.2577,,,,1.17,0.82,9.93,3.33,poisson_baseline_v0
+7b022a82,2026-11-28T14:52:17.591202,560654,Premier League,Arsenal FC,Manchester City FC,2026-11-29T16:30:00Z,Over 2.5 goals,0.3197,,,,1.17,0.82,9.93,3.33,poisson_baseline_v0
+868dcf11,2026-11-28T14:52:17.591202,560654,Premier League,Arsenal FC,Manchester City FC,2026-11-29T16:30:00Z,Under 2.5 goals,0.6803,,,,1.17,0.82,9.93,3.33,poisson_baseline_v0
+8957b6fb,2026-11-28T14:52:17.591202,565871,Bundesliga,TSG 1899 Hoffenheim,FC Augsburg,2026-11-29T16:30:00Z,1X2 - Home,0.2409,,,,1.76,2.72,10.57,4.4,poisson_baseline_v0
+8f3081ca,2026-11-28T14:52:17.591202,565871,Bundesliga,TSG 1899 Hoffenheim,FC Augsburg,2026-11-29T16:30:00Z,1X2 - Draw,0.1779,,,,1.76,2.72,10.57,4.4,poisson_baseline_v0
+8cd4213b,2026-11-28T14:52:17.591202,565871,Bundesliga,TSG 1899 Hoffenheim,FC Augsburg,2026-11-29T16:30:00Z,1X2 - Away,0.5791,,,,1.76,2.72,10.57,4.4,poisson_baseline_v0
+65d15ab7,2026-11-28T14:52:17.591202,565871,Bundesliga,TSG 1899 Hoffenheim,FC Augsburg,2026-11-29T16:30:00Z,Over 2.5 goals,0.8217,,,,1.76,2.72,10.57,4.4,poisson_baseline_v0
+fa4ab4e1,2026-11-28T14:52:17.591202,565871,Bundesliga,TSG 1899 Hoffenheim,FC Augsburg,2026-11-29T16:30:00Z,Under 2.5 goals,0.1783,,,,1.76,2.72,10.57,4.4,poisson_baseline_v0
+6cb5bfd0,2026-11-28T14:52:17.591202,558512,Serie A,AS Roma,AC Monza,2026-11-29T17:00:00Z,1X2 - Home,0.8507,,,,4.03,1.05,9.2,3.87,poisson_baseline_v0
+e595818a,2026-11-28T14:52:17.591202,558512,Serie A,AS Roma,AC Monza,2026-11-29T17:00:00Z,1X2 - Draw,0.0773,,,,4.03,1.05,9.2,3.87,poisson_baseline_v0
+7aac07ba,2026-11-28T14:52:17.591202,558512,Serie A,AS Roma,AC Monza,2026-11-29T17:00:00Z,1X2 - Away,0.0497,,,,4.03,1.05,9.2,3.87,poisson_baseline_v0
+58ed46cd,2026-11-28T14:52:17.591202,558512,Serie A,AS Roma,AC Monza,2026-11-29T17:00:00Z,Over 2.5 goals,0.8593,,,,4.03,1.05,9.2,3.87,poisson_baseline_v0
+7c6c55e2,2026-11-28T14:52:17.591202,558512,Serie A,AS Roma,AC Monza,2026-11-29T17:00:00Z,Under 2.5 goals,0.1407,,,,4.03,1.05,9.2,3.87,poisson_baseline_v0
+c51fcf15,2026-11-28T14:52:17.591202,564758,Primera Division,RC Celta de Vigo,Villarreal CF,2026-11-29T17:30:00Z,1X2 - Home,0.2485,,,,0.83,1.24,9.57,4.0,poisson_baseline_v0
+82c6e21b,2026-11-28T14:52:17.591202,564758,Primera Division,RC Celta de Vigo,Villarreal CF,2026-11-29T17:30:00Z,1X2 - Draw,0.2937,,,,0.83,1.24,9.57,4.0,poisson_baseline_v0
+1852cd7f,2026-11-28T14:52:17.591202,564758,Primera Division,RC Celta de Vigo,Villarreal CF,2026-11-29T17:30:00Z,1X2 - Away,0.4577,,,,0.83,1.24,9.57,4.0,poisson_baseline_v0
+4bc6fe2e,2026-11-28T14:52:17.591202,564758,Primera Division,RC Celta de Vigo,Villarreal CF,2026-11-29T17:30:00Z,Over 2.5 goals,0.3419,,,,0.83,1.24,9.57,4.0,poisson_baseline_v0
+d23b6b6e,2026-11-28T14:52:17.591202,564758,Primera Division,RC Celta de Vigo,Villarreal CF,2026-11-29T17:30:00Z,Under 2.5 goals,0.6581,,,,0.83,1.24,9.57,4.0,poisson_baseline_v0
+59c98e67,2026-11-28T14:52:17.591202,565872,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29T18:30:00Z,1X2 - Home,0.4826,,,,1.71,1.24,9.9,3.87,poisson_baseline_v0
+286394ac,2026-11-28T14:52:17.591202,565872,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29T18:30:00Z,1X2 - Draw,0.2381,,,,1.71,1.24,9.9,3.87,poisson_baseline_v0
+5fda535e,2026-11-28T14:52:17.591202,565872,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29T18:30:00Z,1X2 - Away,0.2792,,,,1.71,1.24,9.9,3.87,poisson_baseline_v0
+891a5038,2026-11-28T14:52:17.591202,565872,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29T18:30:00Z,Over 2.5 goals,0.566,,,,1.71,1.24,9.9,3.87,poisson_baseline_v0
+e5f2d02f,2026-11-28T14:52:17.591202,565872,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29T18:30:00Z,Under 2.5 goals,0.434,,,,1.71,1.24,9.9,3.87,poisson_baseline_v0
+9f15cdd8,2026-11-28T14:52:17.591202,558511,Serie A,Como 1907,Juventus FC,2026-11-29T19:45:00Z,1X2 - Home,0.4594,,,,1.26,0.85,11.1,2.47,poisson_baseline_v0
+13e3484c,2026-11-28T14:52:17.591202,558511,Serie A,Como 1907,Juventus FC,2026-11-29T19:45:00Z,1X2 - Draw,0.2907,,,,1.26,0.85,11.1,2.47,poisson_baseline_v0
+004456bf,2026-11-28T14:52:17.591202,558511,Serie A,Como 1907,Juventus FC,2026-11-29T19:45:00Z,1X2 - Away,0.2499,,,,1.26,0.85,11.1,2.47,poisson_baseline_v0
+f6ca1623,2026-11-28T14:52:17.591202,558511,Serie A,Como 1907,Juventus FC,2026-11-29T19:45:00Z,Over 2.5 goals,0.3514,,,,1.26,0.85,11.1,2.47,poisson_baseline_v0
+d4dfbccf,2026-11-28T14:52:17.591202,558511,Serie A,Como 1907,Juventus FC,2026-11-29T19:45:00Z,Under 2.5 goals,0.6486,,,,1.26,0.85,11.1,2.47,poisson_baseline_v0
+c0cad819,2026-11-28T14:52:17.591202,564764,Primera Division,Real Sociedad de Fútbol,Sevilla FC,2026-11-29T20:00:00Z,1X2 - Home,0.3557,,,,1.81,2.0,9.27,6.07,poisson_baseline_v0
+bb2a1b7b,2026-11-28T14:52:17.591202,564764,Primera Division,Real Sociedad de Fútbol,Sevilla FC,2026-11-29T20:00:00Z,1X2 - Draw,0.2118,,,,1.81,2.0,9.27,6.07,poisson_baseline_v0
+730fbf17,2026-11-28T14:52:17.591202,564764,Primera Division,Real Sociedad de Fútbol,Sevilla FC,2026-11-29T20:00:00Z,1X2 - Away,0.4321,,,,1.81,2.0,9.27,6.07,poisson_baseline_v0
+3cabcbbd,2026-11-28T14:52:17.591202,564764,Primera Division,Real Sociedad de Fútbol,Sevilla FC,2026-11-29T20:00:00Z,Over 2.5 goals,0.7319,,,,1.81,2.0,9.27,6.07,poisson_baseline_v0
+8a3139a3,2026-11-28T14:52:17.591202,564764,Primera Division,Real Sociedad de Fútbol,Sevilla FC,2026-11-29T20:00:00Z,Under 2.5 goals,0.2681,,,,1.81,2.0,9.27,6.07,poisson_baseline_v0

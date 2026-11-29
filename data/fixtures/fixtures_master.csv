@@ -566,23 +566,26 @@ match_id,competition,competition_code,utc_date,status,home_team,away_team,home_s
 559614,Ligue 1,FL1,2026-11-28T19:45:00Z,TIMED,Paris Saint-Germain FC,FC Lorient,,
 559617,Ligue 1,FL1,2026-11-28T19:45:00Z,TIMED,Le Mans FC,Lille OSC,,
 564762,Primera Division,PD,2026-11-28T20:00:00Z,TIMED,Real Madrid CF,Deportivo Alavés,,
-558517,Serie A,SA,2026-11-29T11:30:00Z,TIMED,Udinese Calcio,ACF Fiorentina,,
-560656,Premier League,PL,2026-11-29T12:00:00Z,TIMED,Everton FC,Liverpool FC,,
-564761,Primera Division,PD,2026-11-29T13:00:00Z,TIMED,Valencia CF,CA Osasuna,,
-558509,Serie A,SA,2026-11-29T14:00:00Z,TIMED,US Sassuolo Calcio,SSC Napoli,,
-559619,Ligue 1,FL1,2026-11-29T14:00:00Z,TIMED,AJ Auxerre,Olympique de Marseille,,
-560659,Premier League,PL,2026-11-29T14:05:00Z,TIMED,Brighton & Hove Albion FC,Newcastle United FC,,
-560661,Premier League,PL,2026-11-29T14:05:00Z,TIMED,Crystal Palace FC,Hull City AFC,,
-560660,Premier League,PL,2026-11-29T14:05:00Z,TIMED,Sunderland AFC,Tottenham Hotspur FC,,
-560657,Premier League,PL,2026-11-29T14:05:00Z,TIMED,Fulham FC,AFC Bournemouth,,
-565873,Bundesliga,BL1,2026-11-29T14:30:00Z,TIMED,SC Freiburg,RB Leipzig,,
+558517,Serie A,SA,2026-11-29T11:30:00Z,FINISHED,Udinese Calcio,ACF Fiorentina,1.0,0.0
+560656,Premier League,PL,2026-11-29T12:00:00Z,FINISHED,Everton FC,Liverpool FC,1.0,1.0
+564761,Primera Division,PD,2026-11-29T13:00:00Z,IN_PLAY,Valencia CF,CA Osasuna,1.0,2.0
+559619,Ligue 1,FL1,2026-11-29T14:00:00Z,IN_PLAY,AJ Auxerre,Olympique de Marseille,0.0,1.0
+558509,Serie A,SA,2026-11-29T14:00:00Z,IN_PLAY,US Sassuolo Calcio,SSC Napoli,0.0,0.0
+560661,Premier League,PL,2026-11-29T14:05:00Z,IN_PLAY,Crystal Palace FC,Hull City AFC,0.0,1.0
+560659,Premier League,PL,2026-11-29T14:05:00Z,IN_PLAY,Brighton & Hove Albion FC,Newcastle United FC,0.0,1.0
+560657,Premier League,PL,2026-11-29T14:05:00Z,IN_PLAY,Fulham FC,AFC Bournemouth,1.0,1.0
+560660,Premier League,PL,2026-11-29T14:05:00Z,IN_PLAY,Sunderland AFC,Tottenham Hotspur FC,0.0,1.0
+565873,Bundesliga,BL1,2026-11-29T14:30:00Z,IN_PLAY,SC Freiburg,RB Leipzig,1.0,0.0
 564766,Primera Division,PD,2026-11-29T15:15:00Z,TIMED,RC Deportivo La Coruña,FC Barcelona,,
 559618,Ligue 1,FL1,2026-11-29T16:15:00Z,TIMED,Toulouse FC,Stade Rennais FC 1901,,
-560654,Premier League,PL,2026-11-29T16:30:00Z,TIMED,Arsenal FC,Manchester City FC,,
 565871,Bundesliga,BL1,2026-11-29T16:30:00Z,TIMED,TSG 1899 Hoffenheim,FC Augsburg,,
+560654,Premier League,PL,2026-11-29T16:30:00Z,TIMED,Arsenal FC,Manchester City FC,,
 558512,Serie A,SA,2026-11-29T17:00:00Z,TIMED,AS Roma,AC Monza,,
 564758,Primera Division,PD,2026-11-29T17:30:00Z,TIMED,RC Celta de Vigo,Villarreal CF,,
 565872,Bundesliga,BL1,2026-11-29T18:30:00Z,TIMED,Borussia Dortmund,Bayer 04 Leverkusen,,
-559615,Ligue 1,FL1,2026-11-29T19:45:00Z,TIMED,Olympique Lyonnais,AS Monaco FC,,
 558511,Serie A,SA,2026-11-29T19:45:00Z,TIMED,Como 1907,Juventus FC,,
+559615,Ligue 1,FL1,2026-11-29T19:45:00Z,TIMED,Olympique Lyonnais,AS Monaco FC,,
 564764,Primera Division,PD,2026-11-29T20:00:00Z,TIMED,Real Sociedad de Fútbol,Sevilla FC,,
+558516,Serie A,SA,2026-11-30T17:30:00Z,TIMED,US Lecce,Atalanta BC,,
+558510,Serie A,SA,2026-11-30T19:45:00Z,TIMED,Cagliari Calcio,AC Milan,,
+564763,Primera Division,PD,2026-11-30T20:00:00Z,TIMED,RCD Espanyol de Barcelona,Getafe CF,,

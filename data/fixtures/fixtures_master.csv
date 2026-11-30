@@ -586,6 +586,7 @@ match_id,competition,competition_code,utc_date,status,home_team,away_team,home_s
 558511,Serie A,SA,2026-11-29T19:45:00Z,TIMED,Como 1907,Juventus FC,,
 559615,Ligue 1,FL1,2026-11-29T19:45:00Z,TIMED,Olympique Lyonnais,AS Monaco FC,,
 564764,Primera Division,PD,2026-11-29T20:00:00Z,TIMED,Real Sociedad de Fútbol,Sevilla FC,,
-558516,Serie A,SA,2026-11-30T17:30:00Z,TIMED,US Lecce,Atalanta BC,,
+558516,Serie A,SA,2026-11-30T17:30:00Z,IN_PLAY,US Lecce,Atalanta BC,1.0,2.0
 558510,Serie A,SA,2026-11-30T19:45:00Z,TIMED,Cagliari Calcio,AC Milan,,
 564763,Primera Division,PD,2026-11-30T20:00:00Z,TIMED,RCD Espanyol de Barcelona,Getafe CF,,
+560668,Premier League,PL,2026-12-01T20:00:00Z,TIMED,Coventry City FC,Ipswich Town FC,,

@@ -4969,3 +4969,23 @@ f849893f,2026-11-29T14:52:07.045881,564763,Primera Division,RCD Espanyol de Barc
 10efb2c8,2026-11-29T14:52:07.045881,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,1X2 - Away,0.1851,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
 f98dfd06,2026-11-29T14:52:07.045881,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,Over 2.5 goals,0.2452,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
 0503fa07,2026-11-29T14:52:07.045881,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,Under 2.5 goals,0.7548,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+136a5541,2026-11-30T17:58:55.247833,558516,Serie A,US Lecce,Atalanta BC,2026-11-30T17:30:00Z,1X2 - Home,0.1989,,,,1.35,2.45,8.9,3.73,poisson_baseline_v0
+c05f8d46,2026-11-30T17:58:55.247833,558516,Serie A,US Lecce,Atalanta BC,2026-11-30T17:30:00Z,1X2 - Draw,0.1853,,,,1.35,2.45,8.9,3.73,poisson_baseline_v0
+2a192387,2026-11-30T17:58:55.247833,558516,Serie A,US Lecce,Atalanta BC,2026-11-30T17:30:00Z,1X2 - Away,0.6148,,,,1.35,2.45,8.9,3.73,poisson_baseline_v0
+ac813a96,2026-11-30T17:58:55.247833,558516,Serie A,US Lecce,Atalanta BC,2026-11-30T17:30:00Z,Over 2.5 goals,0.731,,,,1.35,2.45,8.9,3.73,poisson_baseline_v0
+a9996938,2026-11-30T17:58:55.247833,558516,Serie A,US Lecce,Atalanta BC,2026-11-30T17:30:00Z,Under 2.5 goals,0.269,,,,1.35,2.45,8.9,3.73,poisson_baseline_v0
+44e65456,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026-11-30T19:45:00Z,1X2 - Home,0.1115,,,,0.85,2.43,8.5,3.6,poisson_baseline_v0
+0edf9ff3,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026-11-30T19:45:00Z,1X2 - Draw,0.1659,,,,0.85,2.43,8.5,3.6,poisson_baseline_v0
+e25b22c5,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026-11-30T19:45:00Z,1X2 - Away,0.7216,,,,0.85,2.43,8.5,3.6,poisson_baseline_v0
+44c31ce9,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026-11-30T19:45:00Z,Over 2.5 goals,0.6343,,,,0.85,2.43,8.5,3.6,poisson_baseline_v0
+40643d4d,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026-11-30T19:45:00Z,Under 2.5 goals,0.3657,,,,0.85,2.43,8.5,3.6,poisson_baseline_v0
+9a52c960,2026-11-30T17:58:55.247833,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,1X2 - Home,0.4963,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+5fb70587,2026-11-30T17:58:55.247833,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,1X2 - Draw,0.3194,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+6a0e3865,2026-11-30T17:58:55.247833,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,1X2 - Away,0.1843,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+17f63869,2026-11-30T17:58:55.247833,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,Over 2.5 goals,0.2446,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+576a0c5e,2026-11-30T17:58:55.247833,564763,Primera Division,RCD Espanyol de Barcelona,Getafe CF,2026-11-30T20:00:00Z,Under 2.5 goals,0.7554,,,,1.14,0.57,9.03,6.4,poisson_baseline_v0
+536ab2b2,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,1X2 - Home,0.2922,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
+1e434850,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,1X2 - Draw,0.2269,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
+df59dc8e,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,1X2 - Away,0.4807,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
+bf4fb98e,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,Over 2.5 goals,0.6275,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
+20eaf1f2,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,Under 2.5 goals,0.3725,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0

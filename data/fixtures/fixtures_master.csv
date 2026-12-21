@@ -590,3 +590,5 @@ match_id,competition,competition_code,utc_date,status,home_team,away_team,home_s
 558510,Serie A,SA,2026-11-30T19:45:00Z,TIMED,Cagliari Calcio,AC Milan,,
 564763,Primera Division,PD,2026-11-30T20:00:00Z,TIMED,RCD Espanyol de Barcelona,Getafe CF,,
 560668,Premier League,PL,2026-12-01T20:00:00Z,TIMED,Coventry City FC,Ipswich Town FC,,
+564788,Primera Division,PD,2026-12-21T20:00:00Z,TIMED,Athletic Club,Real Betis Balompié,,
+560701,Premier League,PL,2026-12-21T20:00:00Z,TIMED,Chelsea FC,Aston Villa FC,,

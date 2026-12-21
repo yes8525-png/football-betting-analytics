@@ -4989,3 +4989,13 @@ e25b22c5,2026-11-30T17:58:55.247833,558510,Serie A,Cagliari Calcio,AC Milan,2026
 df59dc8e,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,1X2 - Away,0.4807,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
 bf4fb98e,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,Over 2.5 goals,0.6275,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
 20eaf1f2,2026-11-30T17:58:55.247833,560668,Premier League,Coventry City FC,Ipswich Town FC,2026-12-01T20:00:00Z,Under 2.5 goals,0.3725,,,,1.39,1.84,8.39,2.98,poisson_baseline_v0
+09ce8b27,2026-12-21T13:57:11.961232,564788,Primera Division,Athletic Club,Real Betis Balompié,2026-12-21T20:00:00Z,1X2 - Home,0.439,,,,1.75,1.49,10.93,4.07,poisson_baseline_v0
+b34e52c9,2026-12-21T13:57:11.961232,564788,Primera Division,Athletic Club,Real Betis Balompié,2026-12-21T20:00:00Z,1X2 - Draw,0.2309,,,,1.75,1.49,10.93,4.07,poisson_baseline_v0
+efa8ee3d,2026-12-21T13:57:11.961232,564788,Primera Division,Athletic Club,Real Betis Balompié,2026-12-21T20:00:00Z,1X2 - Away,0.3299,,,,1.75,1.49,10.93,4.07,poisson_baseline_v0
+0ed2af69,2026-12-21T13:57:11.961232,564788,Primera Division,Athletic Club,Real Betis Balompié,2026-12-21T20:00:00Z,Over 2.5 goals,0.6269,,,,1.75,1.49,10.93,4.07,poisson_baseline_v0
+b8eb56ed,2026-12-21T13:57:11.961232,564788,Primera Division,Athletic Club,Real Betis Balompié,2026-12-21T20:00:00Z,Under 2.5 goals,0.3731,,,,1.75,1.49,10.93,4.07,poisson_baseline_v0
+d2bda7fb,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,1X2 - Home,0.3116,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
+1eaac6ef,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,1X2 - Draw,0.1901,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
+c9478933,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,1X2 - Away,0.497,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
+91835931,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,Over 2.5 goals,0.8207,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
+fc486d1c,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,Under 2.5 goals,0.1793,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0

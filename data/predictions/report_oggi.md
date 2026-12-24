@@ -1,6 +1,6 @@
 # Previsioni in programma
 
-Generato il 23/12/2026 alle 13:58 (ora italiana).
+Generato il 24/12/2026 alle 14:02 (ora italiana).
 
 Nota: sistema in fase di test/carta, nessuna scommessa reale. Le probabilita' sono stime di un modello statistico (Poisson) basato sullo storico delle squadre, non certezze.
 

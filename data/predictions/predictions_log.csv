@@ -4999,3 +4999,38 @@ d2bda7fb,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa
 c9478933,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,1X2 - Away,0.497,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
 91835931,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,Over 2.5 goals,0.8207,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
 fc486d1c,2026-12-21T13:57:11.961232,560701,Premier League,Chelsea FC,Aston Villa FC,2026-12-21T20:00:00Z,Under 2.5 goals,0.1793,,,,1.97,2.49,10.0,4.8,poisson_baseline_v0
+4eed5b0c,2026-12-25T12:55:22.368717,560702,Premier League,Aston Villa FC,Leeds United FC,2026-12-26T12:30:00Z,1X2 - Home,0.2742,,,,1.0,1.36,9.1,4.27,poisson_baseline_v0
+8d9b999f,2026-12-25T12:55:22.368717,560702,Premier League,Aston Villa FC,Leeds United FC,2026-12-26T12:30:00Z,1X2 - Draw,0.2738,,,,1.0,1.36,9.1,4.27,poisson_baseline_v0
+23f025b0,2026-12-25T12:55:22.368717,560702,Premier League,Aston Villa FC,Leeds United FC,2026-12-26T12:30:00Z,1X2 - Away,0.452,,,,1.0,1.36,9.1,4.27,poisson_baseline_v0
+d16afd9d,2026-12-25T12:55:22.368717,560702,Premier League,Aston Villa FC,Leeds United FC,2026-12-26T12:30:00Z,Over 2.5 goals,0.4187,,,,1.0,1.36,9.1,4.27,poisson_baseline_v0
+4997dfbe,2026-12-25T12:55:22.368717,560702,Premier League,Aston Villa FC,Leeds United FC,2026-12-26T12:30:00Z,Under 2.5 goals,0.5813,,,,1.0,1.36,9.1,4.27,poisson_baseline_v0
+76932163,2026-12-25T12:55:22.368717,560705,Premier League,Everton FC,Sunderland AFC,2026-12-26T15:00:00Z,1X2 - Home,0.3574,,,,1.05,1.02,9.77,4.8,poisson_baseline_v0
+061098f8,2026-12-25T12:55:22.368717,560705,Premier League,Everton FC,Sunderland AFC,2026-12-26T15:00:00Z,1X2 - Draw,0.3019,,,,1.05,1.02,9.77,4.8,poisson_baseline_v0
+cb0e9491,2026-12-25T12:55:22.368717,560705,Premier League,Everton FC,Sunderland AFC,2026-12-26T15:00:00Z,1X2 - Away,0.3407,,,,1.05,1.02,9.77,4.8,poisson_baseline_v0
+1c9e39d2,2026-12-25T12:55:22.368717,560705,Premier League,Everton FC,Sunderland AFC,2026-12-26T15:00:00Z,Over 2.5 goals,0.3428,,,,1.05,1.02,9.77,4.8,poisson_baseline_v0
+83008784,2026-12-25T12:55:22.368717,560705,Premier League,Everton FC,Sunderland AFC,2026-12-26T15:00:00Z,Under 2.5 goals,0.6572,,,,1.05,1.02,9.77,4.8,poisson_baseline_v0
+b3687a69,2026-12-25T12:55:22.368717,560708,Premier League,Fulham FC,Brighton & Hove Albion FC,2026-12-26T15:00:00Z,1X2 - Home,0.0702,,,,0.41,1.91,9.87,5.07,poisson_baseline_v0
+0fea0324,2026-12-25T12:55:22.368717,560708,Premier League,Fulham FC,Brighton & Hove Albion FC,2026-12-26T15:00:00Z,1X2 - Draw,0.1916,,,,0.41,1.91,9.87,5.07,poisson_baseline_v0
+42aa12c6,2026-12-25T12:55:22.368717,560708,Premier League,Fulham FC,Brighton & Hove Albion FC,2026-12-26T15:00:00Z,1X2 - Away,0.738,,,,0.41,1.91,9.87,5.07,poisson_baseline_v0
+380f5687,2026-12-25T12:55:22.368717,560708,Premier League,Fulham FC,Brighton & Hove Albion FC,2026-12-26T15:00:00Z,Over 2.5 goals,0.4088,,,,0.41,1.91,9.87,5.07,poisson_baseline_v0
+df2d8178,2026-12-25T12:55:22.368717,560708,Premier League,Fulham FC,Brighton & Hove Albion FC,2026-12-26T15:00:00Z,Under 2.5 goals,0.5912,,,,0.41,1.91,9.87,5.07,poisson_baseline_v0
+29452dcd,2026-12-25T12:55:22.368717,560711,Premier League,Ipswich Town FC,Brentford FC,2026-12-26T15:00:00Z,1X2 - Home,0.0656,,,,0.78,3.01,9.07,4.6,poisson_baseline_v0
+d3d8acd9,2026-12-25T12:55:22.368717,560711,Premier League,Ipswich Town FC,Brentford FC,2026-12-26T15:00:00Z,1X2 - Draw,0.1157,,,,0.78,3.01,9.07,4.6,poisson_baseline_v0
+821658bb,2026-12-25T12:55:22.368717,560711,Premier League,Ipswich Town FC,Brentford FC,2026-12-26T15:00:00Z,1X2 - Away,0.8148,,,,0.78,3.01,9.07,4.6,poisson_baseline_v0
+7ba20ad5,2026-12-25T12:55:22.368717,560711,Premier League,Ipswich Town FC,Brentford FC,2026-12-26T15:00:00Z,Over 2.5 goals,0.726,,,,0.78,3.01,9.07,4.6,poisson_baseline_v0
+4d888af1,2026-12-25T12:55:22.368717,560711,Premier League,Ipswich Town FC,Brentford FC,2026-12-26T15:00:00Z,Under 2.5 goals,0.274,,,,0.78,3.01,9.07,4.6,poisson_baseline_v0
+1ce5bd95,2026-12-25T12:55:22.368717,560709,Premier League,Tottenham Hotspur FC,AFC Bournemouth,2026-12-26T15:00:00Z,1X2 - Home,0.3365,,,,0.97,1.0,10.27,4.53,poisson_baseline_v0
+c192b76f,2026-12-25T12:55:22.368717,560709,Premier League,Tottenham Hotspur FC,AFC Bournemouth,2026-12-26T15:00:00Z,1X2 - Draw,0.3108,,,,0.97,1.0,10.27,4.53,poisson_baseline_v0
+c50ac502,2026-12-25T12:55:22.368717,560709,Premier League,Tottenham Hotspur FC,AFC Bournemouth,2026-12-26T15:00:00Z,1X2 - Away,0.3526,,,,0.97,1.0,10.27,4.53,poisson_baseline_v0
+6ae8f4ca,2026-12-25T12:55:22.368717,560709,Premier League,Tottenham Hotspur FC,AFC Bournemouth,2026-12-26T15:00:00Z,Over 2.5 goals,0.3165,,,,0.97,1.0,10.27,4.53,poisson_baseline_v0
+5420aa9a,2026-12-25T12:55:22.368717,560709,Premier League,Tottenham Hotspur FC,AFC Bournemouth,2026-12-26T15:00:00Z,Under 2.5 goals,0.6835,,,,0.97,1.0,10.27,4.53,poisson_baseline_v0
+604ea59e,2026-12-25T12:55:22.368717,560710,Premier League,Hull City AFC,Liverpool FC,2026-12-26T17:30:00Z,1X2 - Home,0.2556,,,,0.8,1.15,10.97,5.73,poisson_baseline_v0
+f0281499,2026-12-25T12:55:22.368717,560710,Premier League,Hull City AFC,Liverpool FC,2026-12-26T17:30:00Z,1X2 - Draw,0.307,,,,0.8,1.15,10.97,5.73,poisson_baseline_v0
+8c4b4d74,2026-12-25T12:55:22.368717,560710,Premier League,Hull City AFC,Liverpool FC,2026-12-26T17:30:00Z,1X2 - Away,0.4374,,,,0.8,1.15,10.97,5.73,poisson_baseline_v0
+abe1d140,2026-12-25T12:55:22.368717,560710,Premier League,Hull City AFC,Liverpool FC,2026-12-26T17:30:00Z,Over 2.5 goals,0.3089,,,,0.8,1.15,10.97,5.73,poisson_baseline_v0
+5aaa3908,2026-12-25T12:55:22.368717,560710,Premier League,Hull City AFC,Liverpool FC,2026-12-26T17:30:00Z,Under 2.5 goals,0.6911,,,,0.8,1.15,10.97,5.73,poisson_baseline_v0
+9746b129,2026-12-25T12:55:22.368717,560707,Premier League,Newcastle United FC,Manchester City FC,2026-12-26T20:00:00Z,1X2 - Home,0.2585,,,,1.32,1.94,10.2,4.93,poisson_baseline_v0
+004eec67,2026-12-25T12:55:22.368717,560707,Premier League,Newcastle United FC,Manchester City FC,2026-12-26T20:00:00Z,1X2 - Draw,0.2204,,,,1.32,1.94,10.2,4.93,poisson_baseline_v0
+0e75627c,2026-12-25T12:55:22.368717,560707,Premier League,Newcastle United FC,Manchester City FC,2026-12-26T20:00:00Z,1X2 - Away,0.5209,,,,1.32,1.94,10.2,4.93,poisson_baseline_v0
+3a1feef9,2026-12-25T12:55:22.368717,560707,Premier League,Newcastle United FC,Manchester City FC,2026-12-26T20:00:00Z,Over 2.5 goals,0.6321,,,,1.32,1.94,10.2,4.93,poisson_baseline_v0
+470da469,2026-12-25T12:55:22.368717,560707,Premier League,Newcastle United FC,Manchester City FC,2026-12-26T20:00:00Z,Under 2.5 goals,0.3679,,,,1.32,1.94,10.2,4.93,poisson_baseline_v0

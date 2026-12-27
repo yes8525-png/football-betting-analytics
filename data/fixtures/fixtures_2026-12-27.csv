@@ -1,0 +1,4 @@
+match_id,competition,competition_code,utc_date,status,home_team,away_team,home_score,away_score
+560706,Premier League,PL,2026-12-27T14:00:00Z,TIMED,Coventry City FC,Chelsea FC,,
+560703,Premier League,PL,2026-12-27T16:30:00Z,TIMED,Manchester United FC,Nottingham Forest FC,,
+560704,Premier League,PL,2026-12-27T19:00:00Z,TIMED,Crystal Palace FC,Arsenal FC,,

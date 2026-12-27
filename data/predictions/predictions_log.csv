@@ -5084,3 +5084,18 @@ a368b754,2026-12-26T12:14:08.817023,560704,Premier League,Crystal Palace FC,Arse
 a03ab591,2026-12-26T12:14:08.817023,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,1X2 - Away,0.8017,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
 a5d8df44,2026-12-26T12:14:08.817023,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,Over 2.5 goals,0.7501,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
 21fa8bdb,2026-12-26T12:14:08.817023,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,Under 2.5 goals,0.2499,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
+cc015de5,2026-12-27T12:28:27.100816,560706,Premier League,Coventry City FC,Chelsea FC,2026-12-27T14:00:00Z,1X2 - Home,0.1502,,,,1.31,2.85,9.83,3.67,poisson_baseline_v0
+cad03030,2026-12-27T12:28:27.100816,560706,Premier League,Coventry City FC,Chelsea FC,2026-12-27T14:00:00Z,1X2 - Draw,0.1568,,,,1.31,2.85,9.83,3.67,poisson_baseline_v0
+3d2f6960,2026-12-27T12:28:27.100816,560706,Premier League,Coventry City FC,Chelsea FC,2026-12-27T14:00:00Z,1X2 - Away,0.6903,,,,1.31,2.85,9.83,3.67,poisson_baseline_v0
+197f99e5,2026-12-27T12:28:27.100816,560706,Premier League,Coventry City FC,Chelsea FC,2026-12-27T14:00:00Z,Over 2.5 goals,0.7826,,,,1.31,2.85,9.83,3.67,poisson_baseline_v0
+1340a82a,2026-12-27T12:28:27.100816,560706,Premier League,Coventry City FC,Chelsea FC,2026-12-27T14:00:00Z,Under 2.5 goals,0.2174,,,,1.31,2.85,9.83,3.67,poisson_baseline_v0
+5287b79e,2026-12-27T12:28:27.100816,560703,Premier League,Manchester United FC,Nottingham Forest FC,2026-12-27T16:30:00Z,1X2 - Home,0.2377,,,,1.2,1.91,9.6,4.53,poisson_baseline_v0
+08d448d2,2026-12-27T12:28:27.100816,560703,Premier League,Manchester United FC,Nottingham Forest FC,2026-12-27T16:30:00Z,1X2 - Draw,0.2224,,,,1.2,1.91,9.6,4.53,poisson_baseline_v0
+204bb9d6,2026-12-27T12:28:27.100816,560703,Premier League,Manchester United FC,Nottingham Forest FC,2026-12-27T16:30:00Z,1X2 - Away,0.5398,,,,1.2,1.91,9.6,4.53,poisson_baseline_v0
+3be25e1f,2026-12-27T12:28:27.100816,560703,Premier League,Manchester United FC,Nottingham Forest FC,2026-12-27T16:30:00Z,Over 2.5 goals,0.6017,,,,1.2,1.91,9.6,4.53,poisson_baseline_v0
+bc591a6d,2026-12-27T12:28:27.100816,560703,Premier League,Manchester United FC,Nottingham Forest FC,2026-12-27T16:30:00Z,Under 2.5 goals,0.3983,,,,1.2,1.91,9.6,4.53,poisson_baseline_v0
+b8c4bb3a,2026-12-27T12:28:27.100816,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,1X2 - Home,0.0749,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
+3700f262,2026-12-27T12:28:27.100816,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,1X2 - Draw,0.119,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
+51643bd3,2026-12-27T12:28:27.100816,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,1X2 - Away,0.8017,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
+6fbf18d1,2026-12-27T12:28:27.100816,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,Over 2.5 goals,0.7501,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0
+fd4cc7fc,2026-12-27T12:28:27.100816,560704,Premier League,Crystal Palace FC,Arsenal FC,2026-12-27T19:00:00Z,Under 2.5 goals,0.2499,,,,0.88,3.07,10.07,4.07,poisson_baseline_v0

@@ -602,3 +602,6 @@ match_id,competition,competition_code,utc_date,status,home_team,away_team,home_s
 560706,Premier League,PL,2026-12-27T14:00:00Z,TIMED,Coventry City FC,Chelsea FC,,
 560703,Premier League,PL,2026-12-27T16:30:00Z,TIMED,Manchester United FC,Nottingham Forest FC,,
 560704,Premier League,PL,2026-12-27T19:00:00Z,TIMED,Crystal Palace FC,Arsenal FC,,
+560716,Premier League,PL,2026-12-29T19:30:00Z,TIMED,Hull City AFC,Leeds United FC,,
+560719,Premier League,PL,2026-12-29T19:30:00Z,TIMED,Tottenham Hotspur FC,Brighton & Hove Albion FC,,
+560720,Premier League,PL,2026-12-29T20:15:00Z,TIMED,Everton FC,Manchester City FC,,

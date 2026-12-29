@@ -1,0 +1,11 @@
+match_id,competition,competition_code,utc_date,status,home_team,away_team,home_score,away_score
+560719,Premier League,PL,2026-12-29T19:30:00Z,TIMED,Tottenham Hotspur FC,Brighton & Hove Albion FC,,
+560716,Premier League,PL,2026-12-29T19:30:00Z,TIMED,Hull City AFC,Leeds United FC,,
+560720,Premier League,PL,2026-12-29T20:15:00Z,TIMED,Everton FC,Manchester City FC,,
+560715,Premier League,PL,2026-12-30T19:30:00Z,TIMED,Newcastle United FC,Nottingham Forest FC,,
+560721,Premier League,PL,2026-12-30T19:30:00Z,TIMED,Crystal Palace FC,AFC Bournemouth,,
+560717,Premier League,PL,2026-12-30T19:30:00Z,TIMED,Manchester United FC,Sunderland AFC,,
+560713,Premier League,PL,2026-12-30T19:30:00Z,TIMED,Coventry City FC,Brentford FC,,
+560712,Premier League,PL,2026-12-30T19:30:00Z,TIMED,Fulham FC,Arsenal FC,,
+560718,Premier League,PL,2026-12-30T20:15:00Z,TIMED,Ipswich Town FC,Chelsea FC,,
+560714,Premier League,PL,2026-12-30T20:15:00Z,TIMED,Aston Villa FC,Liverpool FC,,

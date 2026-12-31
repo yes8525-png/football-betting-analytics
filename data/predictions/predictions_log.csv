@@ -5199,3 +5199,8 @@ ee559ad1,2026-12-30T13:30:34.776248,560714,Premier League,Aston Villa FC,Liverpo
 57edb341,2026-12-30T13:30:34.776248,560714,Premier League,Aston Villa FC,Liverpool FC,2026-12-30T20:15:00Z,1X2 - Away,0.3792,,,,1.15,1.23,10.5,5.07,poisson_baseline_v0
 8ebc68d4,2026-12-30T13:30:34.776248,560714,Premier League,Aston Villa FC,Liverpool FC,2026-12-30T20:15:00Z,Over 2.5 goals,0.4255,,,,1.15,1.23,10.5,5.07,poisson_baseline_v0
 17989dba,2026-12-30T13:30:34.776248,560714,Premier League,Aston Villa FC,Liverpool FC,2026-12-30T20:15:00Z,Under 2.5 goals,0.5745,,,,1.15,1.23,10.5,5.07,poisson_baseline_v0
+30535f46,2026-12-31T13:45:18.886281,560724,Premier League,Leeds United FC,Everton FC,2027-01-01T20:00:00Z,1X2 - Home,0.6153,,,,1.51,0.53,9.57,3.8,poisson_baseline_v0
+2b268324,2026-12-31T13:45:18.886281,560724,Premier League,Leeds United FC,Everton FC,2027-01-01T20:00:00Z,1X2 - Draw,0.2563,,,,1.51,0.53,9.57,3.8,poisson_baseline_v0
+0d3a41fa,2026-12-31T13:45:18.886281,560724,Premier League,Leeds United FC,Everton FC,2027-01-01T20:00:00Z,1X2 - Away,0.1284,,,,1.51,0.53,9.57,3.8,poisson_baseline_v0
+f1d32766,2026-12-31T13:45:18.886281,560724,Premier League,Leeds United FC,Everton FC,2027-01-01T20:00:00Z,Over 2.5 goals,0.3353,,,,1.51,0.53,9.57,3.8,poisson_baseline_v0
+d51a13aa,2026-12-31T13:45:18.886281,560724,Premier League,Leeds United FC,Everton FC,2027-01-01T20:00:00Z,Under 2.5 goals,0.6647,,,,1.51,0.53,9.57,3.8,poisson_baseline_v0
